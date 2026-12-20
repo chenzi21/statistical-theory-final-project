@@ -1,0 +1,15 @@
+{
+  "pooled_improvement": 0.0016478581206995518,
+  "positive_seasons": 3,
+  "sign_test_n": 7,
+  "sign_test_p": 0.7734375,
+  "descriptive_criterion_met": false,
+  "test_fit": {
+    "estimate": -0.1314546819553268,
+    "se": 0.49168810019583487,
+    "ci_low": -1.334572121391475,
+    "ci_high": 1.0716627574808213,
+    "p": 0.6009254156381002,
+    "alternative": "greater"
+  }
+}
