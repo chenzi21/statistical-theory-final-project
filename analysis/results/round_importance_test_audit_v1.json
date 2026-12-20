@@ -1,0 +1,71 @@
+{
+  "frozen_protocol_commit": "70df89abe44bafcbb9bc934bb8d365eb0af20a30",
+  "inputs": [
+    {
+      "season": "2022-23",
+      "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2023.csv",
+      "sha256": "f0347198c91826ad9fd98938513fb4b883ca50bf9c726793e10799b0bde50cc3",
+      "regular_games": 1230,
+      "playoff_games": 84,
+      "team_seasons": 30,
+      "series": 15,
+      "playoff_qualifiers": 16,
+      "official_bracket_match": false,
+      "neutral_site_both_away_markers": 0,
+      "all_checks_passed": true,
+      "discovery_overlap_all_rating_columns_match_to_6_decimals": true,
+      "discovery_overlap_series_exact_match": true
+    },
+    {
+      "season": "2023-24",
+      "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2024.csv",
+      "sha256": "68183adb8f38392572b165acd69bcd114b2ad1691e611b61d991484117db2069",
+      "regular_games": 1230,
+      "playoff_games": 82,
+      "team_seasons": 30,
+      "series": 15,
+      "playoff_qualifiers": 16,
+      "official_bracket_match": true,
+      "neutral_site_both_away_markers": 0,
+      "all_checks_passed": true
+    },
+    {
+      "season": "2024-25",
+      "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2025.csv",
+      "sha256": "4647a987844fa31d0bdaab51e96ee3026a306d32e4181ae41f34faf1a5dbfb62",
+      "regular_games": 1230,
+      "playoff_games": 84,
+      "team_seasons": 30,
+      "series": 15,
+      "playoff_qualifiers": 16,
+      "official_bracket_match": true,
+      "neutral_site_both_away_markers": 5,
+      "all_checks_passed": true
+    },
+    {
+      "season": "2025-26",
+      "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2026.csv",
+      "sha256": "b9ff4a4c054d70f503549a8909e9da8a2c987d06ea9dd1e80ca5502bc9a49213",
+      "regular_games": 1230,
+      "playoff_games": 85,
+      "team_seasons": 30,
+      "series": 15,
+      "playoff_qualifiers": 16,
+      "official_bracket_match": true,
+      "neutral_site_both_away_markers": 5,
+      "all_checks_passed": true
+    }
+  ],
+  "criteria_met": false,
+  "positive_seasons": 1,
+  "descriptive_test_fit": {
+    "rank": 8,
+    "separation_lp_status": 2,
+    "theta": -6.05893611691413,
+    "beta_O": 1.105028458392203,
+    "beta_D": 0.14700345817756053,
+    "gamma_O": 5.7550812794835675,
+    "gamma_D": -0.30385483743056224
+  },
+  "inference": "No confirmatory cluster Wald test/CI: three seasons."
+}

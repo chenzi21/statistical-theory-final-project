@@ -41,3 +41,13 @@ Higher is better for both. For a regular-season game, exclude that game's points
 The v3 CSV appends only these columns: `regular_season_adjusted_offensive_advantage`, `regular_season_adjusted_defensive_advantage`, `playoffs_adjusted_offensive_advantage`, `playoffs_adjusted_defensive_advantage`. Orientation AO−AD and changes are derived from them rather than stored redundantly. Orientation contrasts scoring and prevention relative to opponent baselines; it is not a direct measurement of deliberate strategic choices.
 
 Source: `NBA_Data_Part_1.zip`, member game.csv, SHA256 ae3b37ed89219b4c6c0aad4a3db7916b6d9cf64ad99a0adcd769d860ab052a36. Full data audit and methods under analysis/. Reproduce from the project root using `python analysis/build_opponent_adjusted_v3.py /path/to/NBA_Data_Part_1.zip` and `python analysis/analyze_opponent_adjusted_v3.py` after installing numpy, pandas, scipy; run in a fresh copy or move existing generated output files out of the target paths first. Scripts refuse overwrites.
+
+## Untouched holdout test datasets (separate from discovery/training)
+
+Season ending years 2024–2026 refer to 2023–24, 2024–25 and 2025–26. These are **test data**, not new versions of the 30-season discovery table. Do not add them to training for the frozen experiment.
+
+- [nba_team_seasons_test_2024_2026_v1.csv](nba_team_seasons_test_2024_2026_v1.csv): 90 team-seasons, v3-compatible ratings and added team ID for reproducible joins.
+- [nba_playoff_series_test_2024_2026_v1.csv](nba_playoff_series_test_2024_2026_v1.csv): 45 playoff series (15 per season), includes NBA series ID.
+- [Source provenance, validation and frozen test results](../analysis/README_round_importance_test_v1.md).
+
+Training latest v3 and all earlier training CSVs remain unchanged.
