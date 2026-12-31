@@ -18,6 +18,18 @@ First split games chronologically near the midpoint of the league schedule. Then
 
 ![Randomized split-half reliability and convergence](../graphs/methodological_reliability_v1.svg)
 
+### What the correlation measures
+
+Split-half methods originate in classical test theory (see the discussion of parallel measurements and the Spearman–Brown correction in [Ofqual, *Conceptualising and interpreting reliability*](https://assets.publishing.service.gov.uk/media/5a814e92ed915d74e33fd7c7/2010-02-05-conceptualising-and-interpreting-reliability.pdf)). Here we use the uncorrected split-half Pearson correlation as an operational measure of consistency, not an estimate of the reliability of the entire season's metric.
+
+In the illustrative measurement model $D_1=T+\varepsilon_1$, $D_2=T+\varepsilon_2$, if the latent true strength $T$ is stable, errors are uncorrelated with $T$, and the two error variances are equal, the half-score correlation is
+
+$$
+\operatorname{Corr}(D_1,D_2)=\frac{\operatorname{Var}(T)+\operatorname{Cov}(\varepsilon_1,\varepsilon_2)}{\operatorname{Var}(T)+\operatorname{Var}(\varepsilon)}.
+$$
+
+Only with zero error covariance does this become the usual true-score variance fraction. Neither uncorrelated errors nor a stable latent strength has been established for NBA game samples: persistent measurement limitations, shared opponents, schedule effects, and real changes in team strength may affect both halves. Reduced true-strength dispersion can also lower the correlation without increased error variance. Random splitting and averaging reduce Monte Carlo sensitivity to the choice of split; they do not establish the classical measurement assumptions. We therefore interpret the observed change as a change in consistency, not as direct identification of increasing measurement error.
+
 ### Principal randomized results
 
 | Metric | Traditional (17 seasons) | Modern (13 seasons) | Modern − traditional | Two-sided p |
