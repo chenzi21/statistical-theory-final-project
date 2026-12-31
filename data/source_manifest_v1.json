@@ -1,0 +1,978 @@
+{
+  "source": "SportsDataverse redistribution; NOT direct retrieval from NBA Stats API",
+  "release_api": "https://api.github.com/repos/sportsdataverse/sportsdataverse-data/releases/tags/nba_stats_team_game_logs",
+  "release_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_team_game_logs",
+  "release_manifest_sha256": "a1cffb90dfe53c6439e61677b5dc20b64cd98ec3f59bc0a78cc28e6e2ca4889c",
+  "archive_only_seasons": [
+    "1996-97",
+    "1997-98",
+    "1998-99",
+    "1999-00",
+    "2000-01",
+    "2001-02",
+    "2002-03",
+    "2003-04",
+    "2004-05",
+    "2005-06",
+    "2006-07",
+    "2007-08",
+    "2008-09",
+    "2009-10",
+    "2010-11",
+    "2011-12",
+    "2012-13",
+    "2013-14",
+    "2014-15",
+    "2015-16",
+    "2016-17",
+    "2017-18",
+    "2018-19",
+    "2019-20",
+    "2020-21",
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26"
+  ],
+  "season_audits": [
+    {
+      "season": "1996-97",
+      "regular_games": 1189,
+      "playoff_games": 72,
+      "regular_teams": 29,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Chicago Bulls",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 144,
+        "regular-season": 2378
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_1997.csv",
+        "asset_id": 743897195,
+        "archive_asset_updated_at": "2026-11-13T14:11:19Z",
+        "bytes": 406668,
+        "sha256": "84bc1489a5b8d7cb68326a4465f4adb7937912862615026b5fc7ecf502d826b2",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "1997-98",
+      "regular_games": 1189,
+      "playoff_games": 71,
+      "regular_teams": 29,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Chicago Bulls",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 142,
+        "regular-season": 2378
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_1998.csv",
+        "asset_id": 743898919,
+        "archive_asset_updated_at": "2026-11-13T14:11:48Z",
+        "bytes": 405383,
+        "sha256": "ad46a829c7188f751e90cdbda61733a0dc30196e2ccec0ac9c086f0620ef5101",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "1998-99",
+      "regular_games": 725,
+      "playoff_games": 66,
+      "regular_teams": 29,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "San Antonio Spurs",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 132,
+        "regular-season": 1450
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_1999.csv",
+        "asset_id": 743900752,
+        "archive_asset_updated_at": "2026-11-13T14:12:16Z",
+        "bytes": 254200,
+        "sha256": "dbb656cb9bcc0c1afb08bce48ee2a400eaec3fe84b8586897652801149b52517",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "1999-00",
+      "regular_games": 1189,
+      "playoff_games": 75,
+      "regular_teams": 29,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Los Angeles Lakers",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 150,
+        "regular-season": 2378
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2000.csv",
+        "asset_id": 743902167,
+        "archive_asset_updated_at": "2026-11-13T14:12:45Z",
+        "bytes": 407064,
+        "sha256": "aeac7c789c663720aa2bc0bb600b3ec717a219b5223c00d2d695942e42625306",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": false
+    },
+    {
+      "season": "2000-01",
+      "regular_games": 1189,
+      "playoff_games": 71,
+      "regular_teams": 29,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Los Angeles Lakers",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 142,
+        "regular-season": 2378
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2001.csv",
+        "asset_id": 743903770,
+        "archive_asset_updated_at": "2026-11-13T14:13:15Z",
+        "bytes": 405537,
+        "sha256": "e5557c073aad110e1f48394cad262e174742c262fa2947fd4872a9b5ec2c266d",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2001-02",
+      "regular_games": 1189,
+      "playoff_games": 71,
+      "regular_teams": 29,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Los Angeles Lakers",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 142,
+        "regular-season": 2378
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2002.csv",
+        "asset_id": 743905664,
+        "archive_asset_updated_at": "2026-11-13T14:13:44Z",
+        "bytes": 405406,
+        "sha256": "664ccdf5ef0f1f21fb0c090319384e5963264196d7bc5dda2b4fb208549d1d6d",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": false
+    },
+    {
+      "season": "2002-03",
+      "regular_games": 1189,
+      "playoff_games": 88,
+      "regular_teams": 29,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "San Antonio Spurs",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 176,
+        "regular-season": 2378
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2003.csv",
+        "asset_id": 743907233,
+        "archive_asset_updated_at": "2026-11-13T14:14:14Z",
+        "bytes": 410887,
+        "sha256": "960e1655396fd907deef3865542f341727be05f7ec01d24a84581648714b61a7",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2003-04",
+      "regular_games": 1189,
+      "playoff_games": 82,
+      "regular_teams": 29,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Detroit Pistons",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 164,
+        "regular-season": 2378
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2004.csv",
+        "asset_id": 743908977,
+        "archive_asset_updated_at": "2026-11-13T14:14:45Z",
+        "bytes": 409001,
+        "sha256": "b16a94fcbd8efa19c695feac76c451380b0b56103f849d10de3260f844aba9de",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2004-05",
+      "regular_games": 1230,
+      "playoff_games": 84,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "San Antonio Spurs",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 168,
+        "regular-season": 2460
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2005.csv",
+        "asset_id": 743910747,
+        "archive_asset_updated_at": "2026-11-13T14:15:17Z",
+        "bytes": 423147,
+        "sha256": "2b99895fa131c2f57f62059c76b6326411c13d93da5891cc999761082ef5a623",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2005-06",
+      "regular_games": 1230,
+      "playoff_games": 89,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Miami Heat",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 178,
+        "regular-season": 2460
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2006.csv",
+        "asset_id": 743912397,
+        "archive_asset_updated_at": "2026-11-13T14:15:47Z",
+        "bytes": 425569,
+        "sha256": "cef3e7016951e09ec9a4027039d1fc40962e3f3ad30883e7dc8ed0bf2ba70432",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": false
+    },
+    {
+      "season": "2006-07",
+      "regular_games": 1230,
+      "playoff_games": 79,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "San Antonio Spurs",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 158,
+        "regular-season": 2460
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2007.csv",
+        "asset_id": 743914060,
+        "archive_asset_updated_at": "2026-11-13T14:16:19Z",
+        "bytes": 422798,
+        "sha256": "f00ca0a6c1430fd205162529f43dbdbef69997f105e2fa7a13644557cf0221d6",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2007-08",
+      "regular_games": 1230,
+      "playoff_games": 86,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Boston Celtics",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 172,
+        "regular-season": 2460
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2008.csv",
+        "asset_id": 743915770,
+        "archive_asset_updated_at": "2026-11-13T14:16:50Z",
+        "bytes": 424325,
+        "sha256": "a7e406b480efa337f6f6adbcfc5b3c5b27d5e5c0be352a0c99b2bba49db93e13",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2008-09",
+      "regular_games": 1230,
+      "playoff_games": 85,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Los Angeles Lakers",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 170,
+        "regular-season": 2460
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2009.csv",
+        "asset_id": 743917270,
+        "archive_asset_updated_at": "2026-11-13T14:17:20Z",
+        "bytes": 424058,
+        "sha256": "dbafcc4452d8eb85f85aab8be4481cebc576450e816962e1e4e0dae5229b90ff",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2009-10",
+      "regular_games": 1230,
+      "playoff_games": 82,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Los Angeles Lakers",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 164,
+        "regular-season": 2460
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2010.csv",
+        "asset_id": 743919015,
+        "archive_asset_updated_at": "2026-11-13T14:17:52Z",
+        "bytes": 423079,
+        "sha256": "7bca38279466cb4309d1b30bb5e7cac16aa213a83e7919830274aef4f0d71b77",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2010-11",
+      "regular_games": 1230,
+      "playoff_games": 81,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Dallas Mavericks",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 162,
+        "regular-season": 2460
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2011.csv",
+        "asset_id": 743920778,
+        "archive_asset_updated_at": "2026-11-13T14:18:24Z",
+        "bytes": 422604,
+        "sha256": "a0f6242e4db6c70909709cf54b0f3d0ffb8bd126a958ab3f601214717a41c855",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2011-12",
+      "regular_games": 990,
+      "playoff_games": 84,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Miami Heat",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 168,
+        "regular-season": 1980
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2012.csv",
+        "asset_id": 743922316,
+        "archive_asset_updated_at": "2026-11-13T14:18:55Z",
+        "bytes": 345914,
+        "sha256": "53de9a8ba071a7a829f0e8585b5cdd881e50492239ee5fd00ab82f59ab70ebd8",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2012-13",
+      "regular_games": 1229,
+      "playoff_games": 85,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Miami Heat",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 170,
+        "regular-season": 2460
+      },
+      "unplayed_game_exclusion": {
+        "game_id": "0021201214",
+        "placeholder_rows": 2,
+        "reason": "Boston\u2013Indiana scheduled game canceled and not rescheduled; no play or result",
+        "official_source": "https://pr.nba.com/pacers-celtics-game-canceled/",
+        "games_played_by_boston_and_indiana": 81,
+        "games_played_by_other_teams": 82
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2013.csv",
+        "asset_id": 743923742,
+        "archive_asset_updated_at": "2026-11-13T14:19:28Z",
+        "bytes": 423981,
+        "sha256": "037246f69a98d96a0059a14496ae354b6ebc70ff4f5cb4f56df8b6e2fe55aee1",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": false
+    },
+    {
+      "season": "2013-14",
+      "regular_games": 1230,
+      "playoff_games": 89,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "San Antonio Spurs",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 178,
+        "regular-season": 2460
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2014.csv",
+        "asset_id": 743925498,
+        "archive_asset_updated_at": "2026-11-13T14:20:01Z",
+        "bytes": 425959,
+        "sha256": "3fca36652d9e02bef16e0408fc7b1537c74418b465fcb933024f644b01b7fbc3",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2014-15",
+      "regular_games": 1230,
+      "playoff_games": 81,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Golden State Warriors",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 162,
+        "regular-season": 2460
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2015.csv",
+        "asset_id": 743927021,
+        "archive_asset_updated_at": "2026-11-13T14:20:34Z",
+        "bytes": 423660,
+        "sha256": "2f81f95a04260a00f622d927f0f01edee778824e00f5fcf4d13014d9d8a9fdeb",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2015-16",
+      "regular_games": 1230,
+      "playoff_games": 86,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Cleveland Cavaliers",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 172,
+        "regular-season": 2460
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2016.csv",
+        "asset_id": 743928478,
+        "archive_asset_updated_at": "2026-11-13T14:21:09Z",
+        "bytes": 424717,
+        "sha256": "838115483484d7a6884000d05fb569ea4eaaa42428de1983bd04b4c55123b3c4",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2016-17",
+      "regular_games": 1230,
+      "playoff_games": 79,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Golden State Warriors",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 158,
+        "regular-season": 2460
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2017.csv",
+        "asset_id": 743930168,
+        "archive_asset_updated_at": "2026-11-13T14:21:42Z",
+        "bytes": 422954,
+        "sha256": "3f0632b9d86fe3a9121f268e7595bed66b6c8c655885ee39d753f5e0e03ffdbb",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2017-18",
+      "regular_games": 1230,
+      "playoff_games": 82,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Golden State Warriors",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 164,
+        "regular-season": 2460
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2018.csv",
+        "asset_id": 743931734,
+        "archive_asset_updated_at": "2026-11-13T14:22:14Z",
+        "bytes": 424093,
+        "sha256": "81c8180f6c8123d25563d668f70d7e6c68f60efa6dae3ecf2b319856c915fab1",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2018-19",
+      "regular_games": 1230,
+      "playoff_games": 82,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Toronto Raptors",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 164,
+        "regular-season": 2460
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2019.csv",
+        "asset_id": 743933535,
+        "archive_asset_updated_at": "2026-11-13T14:22:45Z",
+        "bytes": 425055,
+        "sha256": "7c3476cb496cbd8599653698744b05f48f1c0f5a512d352121ecc0936c0d7654",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2019-20",
+      "regular_games": 1059,
+      "playoff_games": 83,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Los Angeles Lakers",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 166,
+        "regular-season": 2118
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2020.csv",
+        "asset_id": 743935156,
+        "archive_asset_updated_at": "2026-11-13T14:23:19Z",
+        "bytes": 369722,
+        "sha256": "63bec990489d40405fe36b457231e3f6799c0638f41afbc68bab5b8c24d2cebe",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2020-21",
+      "regular_games": 1080,
+      "playoff_games": 85,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Milwaukee Bucks",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 170,
+        "regular-season": 2160
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2021.csv",
+        "asset_id": 743937326,
+        "archive_asset_updated_at": "2026-11-13T14:23:54Z",
+        "bytes": 377115,
+        "sha256": "733e318aff340ca2be2712f6093649907430d70d9b962aac34bb510a2700fd67",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2021-22",
+      "regular_games": 1230,
+      "playoff_games": 87,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Golden State Warriors",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 174,
+        "regular-season": 2460
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2022.csv",
+        "asset_id": 743938821,
+        "archive_asset_updated_at": "2026-11-13T14:24:27Z",
+        "bytes": 426587,
+        "sha256": "12655d7752de09d7c17eb03dd30ec0a9faaf227f9381f2bcd235abf2cc2b2195",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2022-23",
+      "regular_games": 1230,
+      "playoff_games": 84,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Denver Nuggets",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 168,
+        "regular-season": 2460
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2023.csv",
+        "asset_id": 743940496,
+        "archive_asset_updated_at": "2026-11-13T14:24:58Z",
+        "bytes": 425862,
+        "sha256": "f0347198c91826ad9fd98938513fb4b883ca50bf9c726793e10799b0bde50cc3",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2023-24",
+      "regular_games": 1230,
+      "playoff_games": 82,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Boston Celtics",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 164,
+        "regular-season": 2460
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2024.csv",
+        "asset_id": 743942633,
+        "archive_asset_updated_at": "2026-11-13T14:25:34Z",
+        "bytes": 425491,
+        "sha256": "68183adb8f38392572b165acd69bcd114b2ad1691e611b61d991484117db2069",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2024-25",
+      "regular_games": 1230,
+      "playoff_games": 84,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "Oklahoma City Thunder",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 168,
+        "regular-season": 2460
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2025.csv",
+        "asset_id": 743944339,
+        "archive_asset_updated_at": "2026-11-13T14:26:07Z",
+        "bytes": 426838,
+        "sha256": "4647a987844fa31d0bdaab51e96ee3026a306d32e4181ae41f34faf1a5dbfb62",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    },
+    {
+      "season": "2025-26",
+      "regular_games": 1230,
+      "playoff_games": 85,
+      "regular_teams": 30,
+      "playoff_teams": 16,
+      "series": 15,
+      "series_per_round": {
+        "1": 8,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "champion": "New York Knicks",
+      "validated": true,
+      "raw_rows_by_phase": {
+        "playoffs": 170,
+        "regular-season": 2460
+      },
+      "provenance": {
+        "source": "SportsDataverse redistribution of NBA Stats API team logs",
+        "archive_asset": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_game_logs/team_game_logs_2026.csv",
+        "asset_id": 743946063,
+        "archive_asset_updated_at": "2026-11-13T14:26:38Z",
+        "bytes": 427596,
+        "sha256": "b9ff4a4c054d70f503549a8909e9da8a2c987d06ea9dd1e80ca5502bc9a49213",
+        "hash_matches_release_manifest": true,
+        "retrieval": "verified cached archive asset"
+      },
+      "prior_sample_eligible": true
+    }
+  ]
+}

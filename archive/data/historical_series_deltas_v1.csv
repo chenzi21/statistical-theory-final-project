@@ -1,0 +1,166 @@
+season,round,team_a_id,team_b_id,team_a,team_b,team_a_won,delta_o,delta_d,original_sample,source
+1985-86,1,1610612737,1610612765,Atlanta Hawks,Detroit Pistons,1,-0.27331155664192625,0.79198080968157181,0,legacy historical game data
+1985-86,1,1610612738,1610612741,Boston Celtics,Chicago Bulls,1,0.80934651187112894,3.6202470355150611,0,legacy historical game data
+1985-86,1,1610612742,1610612762,Dallas Mavericks,Utah Jazz,1,2.582721180336764,-2.7305631009872773,0,legacy historical game data
+1985-86,1,1610612743,1610612757,Denver Nuggets,Portland Trail Blazers,1,-0.66392162735177973,0.93209959524510166,0,legacy historical game data
+1985-86,1,1610612745,1610612758,Houston Rockets,Sacramento Kings,1,1.1163835577833767,0.54768311132487635,0,legacy historical game data
+1985-86,1,1610612747,1610612759,Los Angeles Lakers,San Antonio Spurs,1,1.9941399697713482,0.80431316155420729,0,legacy historical game data
+1985-86,1,1610612749,1610612751,Milwaukee Bucks,New Jersey Nets,1,1.7606862106063945,1.5473334127477043,0,legacy historical game data
+1985-86,1,1610612755,1610612764,Philadelphia 76ers,Washington Bullets,1,1.8311800240927432,-0.86114947556283949,0,legacy historical game data
+1985-86,2,1610612737,1610612738,Atlanta Hawks,Boston Celtics,0,-1.0554039606061352,-1.1090902489171355,0,legacy historical game data
+1985-86,2,1610612742,1610612747,Dallas Mavericks,Los Angeles Lakers,0,-0.19141246921296062,-2.0511467926624536,0,legacy historical game data
+1985-86,2,1610612743,1610612745,Denver Nuggets,Houston Rockets,0,-0.87280707834492566,0.66348116260903334,0,legacy historical game data
+1985-86,2,1610612749,1610612755,Milwaukee Bucks,Philadelphia 76ers,1,0.67489266076465582,1.4905180291428524,0,legacy historical game data
+1985-86,3,1610612738,1610612749,Boston Celtics,Milwaukee Bucks,1,0.22843415292529512,-0.12259016476748785,0,legacy historical game data
+1985-86,3,1610612745,1610612747,Houston Rockets,Los Angeles Lakers,1,-1.0291216943492314,-0.50100001771606018,0,legacy historical game data
+1985-86,4,1610612738,1610612745,Boston Celtics,Houston Rockets,1,0.81484353059450132,1.5391251402463362,0,legacy historical game data
+1986-87,1,1610612737,1610612754,Atlanta Hawks,Indiana Pacers,1,1.6322255210475269,0.72613763391883657,0,legacy historical game data
+1986-87,1,1610612738,1610612741,Boston Celtics,Chicago Bulls,1,1.3734810315799884,0.17620040597045078,0,legacy historical game data
+1986-87,1,1610612742,1610612760,Dallas Mavericks,Seattle SuperSonics,0,1.2504463102377257,0.40485569571145968,0,legacy historical game data
+1986-87,1,1610612743,1610612747,Denver Nuggets,Los Angeles Lakers,0,-1.6816750073779239,-1.3723311823354876,0,legacy historical game data
+1986-87,1,1610612744,1610612762,Golden State Warriors,Utah Jazz,1,1.4975025154911026,-3.3567153121729358,0,legacy historical game data
+1986-87,1,1610612745,1610612757,Houston Rockets,Portland Trail Blazers,1,-1.4357575725042657,1.4376209444874077,0,legacy historical game data
+1986-87,1,1610612749,1610612755,Milwaukee Bucks,Philadelphia 76ers,1,0.13931644686184783,1.4597084357757708,0,legacy historical game data
+1986-87,1,1610612764,1610612765,Washington Bullets,Detroit Pistons,0,-1.1984229967368778,-0.09070975674641546,0,legacy historical game data
+1986-87,2,1610612737,1610612765,Atlanta Hawks,Detroit Pistons,0,0.8977544095116069,0.30735627074333072,0,legacy historical game data
+1986-87,2,1610612738,1610612749,Boston Celtics,Milwaukee Bucks,1,1.2101450604645656,-0.72007706053267151,0,legacy historical game data
+1986-87,2,1610612744,1610612747,Golden State Warriors,Los Angeles Lakers,0,-1.8026016580625059,-1.8007255358171432,0,legacy historical game data
+1986-87,2,1610612745,1610612760,Houston Rockets,Seattle SuperSonics,0,-1.2196517033856555,2.1017293318704922,0,legacy historical game data
+1986-87,3,1610612738,1610612765,Boston Celtics,Detroit Pistons,1,1.2132075455128906,-0.4815893058209888,0,legacy historical game data
+1986-87,3,1610612747,1610612760,Los Angeles Lakers,Seattle SuperSonics,1,1.3650977006171738,1.3642180818866945,0,legacy historical game data
+1986-87,4,1610612738,1610612747,Boston Celtics,Los Angeles Lakers,0,-0.29085392094355345,-0.31666375231646338,0,legacy historical game data
+1987-88,1,1610612737,1610612749,Atlanta Hawks,Milwaukee Bucks,1,1.0187552928928969,-0.35464861307366524,1,legacy historical game data
+1987-88,1,1610612738,1610612752,Boston Celtics,New York Knicks,1,2.7413426602423425,-1.6978827277643174,1,legacy historical game data
+1987-88,1,1610612739,1610612741,Cleveland Cavaliers,Chicago Bulls,0,-0.60644885310675711,-0.12628093224437165,1,legacy historical game data
+1987-88,1,1610612742,1610612745,Dallas Mavericks,Houston Rockets,1,1.3364950324811482,-0.84194003962676844,1,legacy historical game data
+1987-88,1,1610612743,1610612760,Denver Nuggets,Seattle SuperSonics,1,-0.00026330467724849926,0.74530215311902737,1,legacy historical game data
+1987-88,1,1610612747,1610612759,Los Angeles Lakers,San Antonio Spurs,1,1.1482386829167814,2.0839237906108865,1,legacy historical game data
+1987-88,1,1610612757,1610612762,Portland Trail Blazers,Utah Jazz,0,1.2944006517411348,-1.7815212156030877,1,legacy historical game data
+1987-88,1,1610612764,1610612765,Washington Bullets,Detroit Pistons,0,-1.1943971023442748,-0.49105309844457101,1,legacy historical game data
+1987-88,2,1610612737,1610612738,Atlanta Hawks,Boston Celtics,0,-1.0655804982656523,0.78281051281054526,1,legacy historical game data
+1987-88,2,1610612741,1610612765,Chicago Bulls,Detroit Pistons,0,-0.38275786391962774,-0.080552104033843164,1,legacy historical game data
+1987-88,2,1610612742,1610612743,Dallas Mavericks,Denver Nuggets,1,0.50796207936866145,-0.50931306959002154,1,legacy historical game data
+1987-88,2,1610612747,1610612762,Los Angeles Lakers,Utah Jazz,1,1.6475044014344078,-1.7567732874724298,1,legacy historical game data
+1987-88,3,1610612738,1610612765,Boston Celtics,Detroit Pistons,0,1.3932992956937957,-1.830080980020218,1,legacy historical game data
+1987-88,3,1610612742,1610612747,Dallas Mavericks,Los Angeles Lakers,0,-0.24347645493465775,-0.065387168950682431,1,legacy historical game data
+1987-88,4,1610612747,1610612765,Los Angeles Lakers,Detroit Pistons,1,0.51500284102606209,-0.90525643498199448,1,legacy historical game data
+1988-89,1,1610612737,1610612749,Atlanta Hawks,Milwaukee Bucks,0,0.58326571083659329,-0.50880664138252196,1,legacy historical game data
+1988-89,1,1610612738,1610612765,Boston Celtics,Detroit Pistons,0,-0.0061169849411719657,-2.2303543672274704,1,legacy historical game data
+1988-89,1,1610612739,1610612741,Cleveland Cavaliers,Chicago Bulls,0,0.28933980749338201,2.0554427394100943,1,legacy historical game data
+1988-89,1,1610612743,1610612756,Denver Nuggets,Phoenix Suns,0,-0.92605166958380392,-0.82812127541792568,1,legacy historical game data
+1988-89,1,1610612744,1610612762,Golden State Warriors,Utah Jazz,1,0.034350603519119893,-2.0913436932778993,1,legacy historical game data
+1988-89,1,1610612745,1610612760,Houston Rockets,Seattle SuperSonics,0,-1.2902680536331372,1.2728153531486144,1,legacy historical game data
+1988-89,1,1610612747,1610612757,Los Angeles Lakers,Portland Trail Blazers,1,1.2243465590311842,0.24798244933806421,1,legacy historical game data
+1988-89,1,1610612752,1610612755,New York Knicks,Philadelphia 76ers,1,-0.74074079287679462,2.0431029167201817,1,legacy historical game data
+1988-89,2,1610612741,1610612752,Chicago Bulls,New York Knicks,1,-0.25162589851966438,-0.092768315313363048,1,legacy historical game data
+1988-89,2,1610612744,1610612756,Golden State Warriors,Phoenix Suns,0,-1.5031185054238192,-0.41707171675335597,1,legacy historical game data
+1988-89,2,1610612747,1610612760,Los Angeles Lakers,Seattle SuperSonics,1,0.66382252537155029,0.52562890091558134,1,legacy historical game data
+1988-89,2,1610612749,1610612765,Milwaukee Bucks,Detroit Pistons,0,-0.1814926265001553,-0.71109805020441508,1,legacy historical game data
+1988-89,3,1610612741,1610612765,Chicago Bulls,Detroit Pistons,0,-0.27909748463758283,-1.3677862946151484,1,legacy historical game data
+1988-89,3,1610612747,1610612756,Los Angeles Lakers,Phoenix Suns,1,0.26719360244770929,-0.51812259444765618,1,legacy historical game data
+1988-89,4,1610612747,1610612765,Los Angeles Lakers,Detroit Pistons,0,0.86496269923915214,-1.4228669442972908,1,legacy historical game data
+1989-90,1,1610612738,1610612752,Boston Celtics,New York Knicks,0,0.71617084116774354,-0.10605846207891856,1,legacy historical game data
+1989-90,1,1610612739,1610612755,Cleveland Cavaliers,Philadelphia 76ers,0,-1.7715902464607773,0.77157624886752307,1,legacy historical game data
+1989-90,1,1610612741,1610612749,Chicago Bulls,Milwaukee Bucks,1,1.4402446002519973,-0.6991767893199492,1,legacy historical game data
+1989-90,1,1610612742,1610612757,Dallas Mavericks,Portland Trail Blazers,0,-0.55901624234667036,-1.4414603933753429,1,legacy historical game data
+1989-90,1,1610612743,1610612759,Denver Nuggets,San Antonio Spurs,0,0.13406981408314253,-1.0181817356641187,1,legacy historical game data
+1989-90,1,1610612745,1610612747,Houston Rockets,Los Angeles Lakers,0,-2.1980757810471592,1.3456884766283568,1,legacy historical game data
+1989-90,1,1610612754,1610612765,Indiana Pacers,Detroit Pistons,0,0.63159550064299919,-3.290547479839093,1,legacy historical game data
+1989-90,1,1610612756,1610612762,Phoenix Suns,Utah Jazz,1,0.57772548641104304,-0.095168092707262675,1,legacy historical game data
+1989-90,2,1610612741,1610612755,Chicago Bulls,Philadelphia 76ers,1,-0.29091100617315058,-0.17197538797942269,1,legacy historical game data
+1989-90,2,1610612747,1610612756,Los Angeles Lakers,Phoenix Suns,0,0.25372033267317429,-0.40024679874822128,1,legacy historical game data
+1989-90,2,1610612752,1610612765,New York Knicks,Detroit Pistons,0,-0.046259298960745432,-1.9111808569846049,1,legacy historical game data
+1989-90,2,1610612757,1610612759,Portland Trail Blazers,San Antonio Spurs,1,0.61747797549242378,0.13496304824464733,1,legacy historical game data
+1989-90,3,1610612741,1610612765,Chicago Bulls,Detroit Pistons,0,0.85606841721294324,-2.4905244981728174,1,legacy historical game data
+1989-90,3,1610612756,1610612757,Phoenix Suns,Portland Trail Blazers,0,0.74065845718952539,-0.89391083978469255,1,legacy historical game data
+1989-90,4,1610612757,1610612765,Portland Trail Blazers,Detroit Pistons,0,0.27664169079886636,-0.29431316951238928,1,legacy historical game data
+1990-91,1,1610612737,1610612765,Atlanta Hawks,Detroit Pistons,0,0.92185715660438872,-2.2366492362899715,1,legacy historical game data
+1990-91,1,1610612738,1610612754,Boston Celtics,Indiana Pacers,1,0.088141688607116464,2.0092346828901864,1,legacy historical game data
+1990-91,1,1610612741,1610612752,Chicago Bulls,New York Knicks,1,1.9777566552997004,0.89582397470919473,1,legacy historical game data
+1990-91,1,1610612744,1610612759,Golden State Warriors,San Antonio Spurs,1,1.1728287682623897,-2.5991076795148649,1,legacy historical game data
+1990-91,1,1610612745,1610612747,Houston Rockets,Los Angeles Lakers,0,-1.2819712540473198,0.29633618782395499,1,legacy historical game data
+1990-91,1,1610612749,1610612755,Milwaukee Bucks,Philadelphia 76ers,0,0.4122716640524145,0.48449714102462788,1,legacy historical game data
+1990-91,1,1610612756,1610612762,Phoenix Suns,Utah Jazz,0,1.0463553046869307,-0.25671074703205898,1,legacy historical game data
+1990-91,1,1610612757,1610612760,Portland Trail Blazers,Seattle SuperSonics,1,0.6769154852260133,1.7053197916089684,1,legacy historical game data
+1990-91,2,1610612738,1610612765,Boston Celtics,Detroit Pistons,0,1.2660018299712461,-0.99099286371684681,1,legacy historical game data
+1990-91,2,1610612741,1610612755,Chicago Bulls,Philadelphia 76ers,1,1.7905287097884632,1.1291160704675098,1,legacy historical game data
+1990-91,2,1610612744,1610612747,Golden State Warriors,Los Angeles Lakers,0,0.035314821295542975,-2.1070560604283677,1,legacy historical game data
+1990-91,2,1610612757,1610612762,Portland Trail Blazers,Utah Jazz,1,1.0187629440323949,0.50787157133852701,1,legacy historical game data
+1990-91,3,1610612741,1610612765,Chicago Bulls,Detroit Pistons,1,1.8949909078103024,-0.44595530601397726,1,legacy historical game data
+1990-91,3,1610612747,1610612757,Los Angeles Lakers,Portland Trail Blazers,1,-0.19756838633285789,-0.21135042454339392,1,legacy historical game data
+1990-91,4,1610612741,1610612747,Chicago Bulls,Los Angeles Lakers,1,0.8001506895197259,-0.34092860373165956,1,legacy historical game data
+1991-92,1,1610612738,1610612754,Boston Celtics,Indiana Pacers,1,-0.36620004918062143,1.2666378728616621,1,legacy historical game data
+1991-92,1,1610612739,1610612751,Cleveland Cavaliers,New Jersey Nets,1,1.9789852480804559,0.014911450160829162,1,legacy historical game data
+1991-92,1,1610612741,1610612748,Chicago Bulls,Miami Heat,1,2.3818836860903634,2.5761530593494424,1,legacy historical game data
+1991-92,1,1610612744,1610612760,Golden State Warriors,Seattle SuperSonics,0,0.95672526822599568,-0.74904729256365676,1,legacy historical game data
+1991-92,1,1610612746,1610612762,Los Angeles Clippers,Utah Jazz,0,-1.8325328396258436,0.7366029818407499,1,legacy historical game data
+1991-92,1,1610612747,1610612757,Los Angeles Lakers,Portland Trail Blazers,0,-0.97002486154747014,-1.8870778323006006,1,legacy historical game data
+1991-92,1,1610612752,1610612765,New York Knicks,Detroit Pistons,1,0.35375018537711256,0.18105451728596589,1,legacy historical game data
+1991-92,1,1610612756,1610612759,Phoenix Suns,San Antonio Spurs,1,1.285256542602131,-0.76939790482150461,1,legacy historical game data
+1991-92,2,1610612738,1610612739,Boston Celtics,Cleveland Cavaliers,0,-0.86679056921054487,0.44254541713726275,1,legacy historical game data
+1991-92,2,1610612741,1610612752,Chicago Bulls,New York Knicks,1,2.0365600564097082,-0.20462068410959455,1,legacy historical game data
+1991-92,2,1610612756,1610612757,Phoenix Suns,Portland Trail Blazers,0,0.23885956650387541,-0.89564246932545066,1,legacy historical game data
+1991-92,2,1610612760,1610612762,Seattle SuperSonics,Utah Jazz,0,-0.46367135555548566,-0.96606010198758296,1,legacy historical game data
+1991-92,3,1610612739,1610612741,Cleveland Cavaliers,Chicago Bulls,0,-0.4709292835798693,-1.4172360523056224,1,legacy historical game data
+1991-92,3,1610612757,1610612762,Portland Trail Blazers,Utah Jazz,1,-0.33324372196469321,0.93091980552224751,1,legacy historical game data
+1991-92,4,1610612741,1610612757,Chicago Bulls,Portland Trail Blazers,1,1.209565580817006,-0.26719311034926374,1,legacy historical game data
+1992-93,1,1610612737,1610612741,Atlanta Hawks,Chicago Bulls,0,-1.1011827973697517,-1.3701834037445808,1,legacy historical game data
+1992-93,1,1610612738,1610612766,Boston Celtics,Charlotte Hornets,0,-0.22192889547030742,0.59718044690788707,1,legacy historical game data
+1992-93,1,1610612739,1610612751,Cleveland Cavaliers,New Jersey Nets,1,2.0832107850734713,-0.35593579145468812,1,legacy historical game data
+1992-93,1,1610612745,1610612746,Houston Rockets,Los Angeles Clippers,1,0.70146294087047278,0.4451250836441849,1,legacy historical game data
+1992-93,1,1610612747,1610612756,Los Angeles Lakers,Phoenix Suns,0,-1.9449269768164861,-0.54812084120027915,1,legacy historical game data
+1992-93,1,1610612752,1610612754,New York Knicks,Indiana Pacers,1,-2.2024324724042783,3.8989297295825942,1,legacy historical game data
+1992-93,1,1610612757,1610612759,Portland Trail Blazers,San Antonio Spurs,0,-0.55040781618429291,0.79465973488169217,1,legacy historical game data
+1992-93,1,1610612760,1610612762,Seattle SuperSonics,Utah Jazz,1,0.73711171589350699,1.0062191609396787,1,legacy historical game data
+1992-93,2,1610612739,1610612741,Cleveland Cavaliers,Chicago Bulls,0,-0.049882460983473376,0.047864352683830713,1,legacy historical game data
+1992-93,2,1610612745,1610612760,Houston Rockets,Seattle SuperSonics,0,-0.7412054897793654,-0.28867946408160972,1,legacy historical game data
+1992-93,2,1610612752,1610612766,New York Knicks,Charlotte Hornets,1,-1.2677578442918711,3.5610459221225286,1,legacy historical game data
+1992-93,2,1610612756,1610612759,Phoenix Suns,San Antonio Spurs,1,1.2776444820419322,0.013719910084527109,1,legacy historical game data
+1992-93,3,1610612741,1610612752,Chicago Bulls,New York Knicks,1,2.3927702792846355,-2.4176380757034708,1,legacy historical game data
+1992-93,3,1610612756,1610612760,Phoenix Suns,Seattle SuperSonics,1,0.54555885441055363,-0.80097503811789883,1,legacy historical game data
+1992-93,4,1610612741,1610612756,Chicago Bulls,Phoenix Suns,1,-0.17806078923091051,0.28608280561949784,1,legacy historical game data
+1993-94,1,1610612737,1610612748,Atlanta Hawks,Miami Heat,1,-0.82718919477052966,1.5397211227108556,0,NBA Stats team boxscores via SportsDataverse
+1993-94,1,1610612739,1610612741,Cleveland Cavaliers,Chicago Bulls,0,0.99911707667891836,-0.64741112679291724,0,NBA Stats team boxscores via SportsDataverse
+1993-94,1,1610612743,1610612760,Denver Nuggets,Seattle SuperSonics,1,-2.3535228157610968,-0.099750589386480959,0,NBA Stats team boxscores via SportsDataverse
+1993-94,1,1610612744,1610612756,Golden State Warriors,Phoenix Suns,0,-1.0517043785933411,0.041188628910398872,0,NBA Stats team boxscores via SportsDataverse
+1993-94,1,1610612745,1610612757,Houston Rockets,Portland Trail Blazers,1,-0.61542758906236639,1.0905038471926058,0,NBA Stats team boxscores via SportsDataverse
+1993-94,1,1610612751,1610612752,New Jersey Nets,New York Knicks,0,0.62753812962501532,-2.0023030414920746,0,NBA Stats team boxscores via SportsDataverse
+1993-94,1,1610612753,1610612754,Orlando Magic,Indiana Pacers,0,0.77120629173904587,-0.56754435444693141,0,NBA Stats team boxscores via SportsDataverse
+1993-94,1,1610612759,1610612762,San Antonio Spurs,Utah Jazz,0,0.71459916521142131,-0.25675611813169597,0,NBA Stats team boxscores via SportsDataverse
+1993-94,2,1610612737,1610612754,Atlanta Hawks,Indiana Pacers,0,-0.43050457000072617,0.92790962360408535,0,NBA Stats team boxscores via SportsDataverse
+1993-94,2,1610612741,1610612752,Chicago Bulls,New York Knicks,0,0.32259487280154392,-1.4623856697440369,0,NBA Stats team boxscores via SportsDataverse
+1993-94,2,1610612743,1610612762,Denver Nuggets,Utah Jazz,0,-1.6482685249012188,0.68465693930407845,0,NBA Stats team boxscores via SportsDataverse
+1993-94,2,1610612745,1610612756,Houston Rockets,Phoenix Suns,1,-1.9137083117982776,1.6197861235291633,0,NBA Stats team boxscores via SportsDataverse
+1993-94,3,1610612745,1610612762,Houston Rockets,Utah Jazz,1,-0.90636176550796055,0.84439232228172867,0,NBA Stats team boxscores via SportsDataverse
+1993-94,3,1610612752,1610612754,New York Knicks,Indiana Pacers,1,-0.975902547542016,1.9529266881700484,0,NBA Stats team boxscores via SportsDataverse
+1993-94,4,1610612745,1610612752,Houston Rockets,New York Knicks,1,0.22229075768290238,-0.99701016949353161,0,NBA Stats team boxscores via SportsDataverse
+1994-95,1,1610612737,1610612754,Atlanta Hawks,Indiana Pacers,0,-0.98519039524507113,0.33601884567759122,1,NBA Stats team boxscores via SportsDataverse
+1994-95,1,1610612738,1610612753,Boston Celtics,Orlando Magic,0,-1.8466910093593991,-0.87828016568456124,1,NBA Stats team boxscores via SportsDataverse
+1994-95,1,1610612739,1610612752,Cleveland Cavaliers,New York Knicks,0,-0.46139561425382969,-0.32988229596090202,1,NBA Stats team boxscores via SportsDataverse
+1994-95,1,1610612741,1610612766,Chicago Bulls,Charlotte Hornets,1,-0.022066444420035525,0.60880186534631886,1,NBA Stats team boxscores via SportsDataverse
+1994-95,1,1610612743,1610612759,Denver Nuggets,San Antonio Spurs,0,-0.7735866279529714,-0.97558797425658383,1,NBA Stats team boxscores via SportsDataverse
+1994-95,1,1610612745,1610612762,Houston Rockets,Utah Jazz,1,-1.3609367542861381,-0.46586675965910329,1,NBA Stats team boxscores via SportsDataverse
+1994-95,1,1610612747,1610612760,Los Angeles Lakers,Seattle SuperSonics,1,-1.5289893743610088,-1.1196720860818996,1,NBA Stats team boxscores via SportsDataverse
+1994-95,1,1610612756,1610612757,Phoenix Suns,Portland Trail Blazers,1,1.5916719611758472,-2.1772777930454073,1,NBA Stats team boxscores via SportsDataverse
+1994-95,2,1610612741,1610612753,Chicago Bulls,Orlando Magic,0,-1.6080133200318594,1.3892085639461216,1,NBA Stats team boxscores via SportsDataverse
+1994-95,2,1610612745,1610612756,Houston Rockets,Phoenix Suns,1,-1.3379055128602637,1.226114159324136,1,NBA Stats team boxscores via SportsDataverse
+1994-95,2,1610612747,1610612759,Los Angeles Lakers,San Antonio Spurs,0,-0.76518979683431743,-1.3818998156992186,1,NBA Stats team boxscores via SportsDataverse
+1994-95,2,1610612752,1610612754,New York Knicks,Indiana Pacers,0,-0.79166152425163672,0.81828026801262577,1,NBA Stats team boxscores via SportsDataverse
+1994-95,3,1610612745,1610612759,Houston Rockets,San Antonio Spurs,1,-0.54114476470011719,-0.72021418614590726,1,NBA Stats team boxscores via SportsDataverse
+1994-95,3,1610612753,1610612754,Orlando Magic,Indiana Pacers,1,1.5089629701271532,-0.90576079179077018,1,NBA Stats team boxscores via SportsDataverse
+1994-95,4,1610612745,1610612753,Houston Rockets,Orlando Magic,1,-1.5681071887588578,0.43136080419944656,1,NBA Stats team boxscores via SportsDataverse
+1995-96,1,1610612737,1610612754,Atlanta Hawks,Indiana Pacers,1,-0.36056592876490989,-0.2477571595794813,0,NBA Stats team boxscores via SportsDataverse
+1995-96,1,1610612739,1610612752,Cleveland Cavaliers,New York Knicks,0,1.0649166667191974,-1.1524887760091769,0,NBA Stats team boxscores via SportsDataverse
+1995-96,1,1610612741,1610612748,Chicago Bulls,Miami Heat,1,2.5104228652801641,0.72843353209344452,0,NBA Stats team boxscores via SportsDataverse
+1995-96,1,1610612745,1610612747,Houston Rockets,Los Angeles Lakers,1,-0.46186929119396741,-0.36850155120324418,0,NBA Stats team boxscores via SportsDataverse
+1995-96,1,1610612753,1610612765,Orlando Magic,Detroit Pistons,1,1.3192827192632333,-0.65192220361840691,0,NBA Stats team boxscores via SportsDataverse
+1995-96,1,1610612756,1610612759,Phoenix Suns,San Antonio Spurs,0,0.065180035230335109,-2.1693986715917868,0,NBA Stats team boxscores via SportsDataverse
+1995-96,1,1610612757,1610612762,Portland Trail Blazers,Utah Jazz,0,-2.0548486981986063,1.043433965711434,0,NBA Stats team boxscores via SportsDataverse
+1995-96,1,1610612758,1610612760,Sacramento Kings,Seattle SuperSonics,0,-1.0554653012312176,-2.275401590367804,0,NBA Stats team boxscores via SportsDataverse
+1995-96,2,1610612737,1610612753,Atlanta Hawks,Orlando Magic,0,-1.0073733303946066,-0.21823514026718138,0,NBA Stats team boxscores via SportsDataverse
+1995-96,2,1610612741,1610612752,Chicago Bulls,New York Knicks,1,2.3217110418911564,0.65329220069625382,0,NBA Stats team boxscores via SportsDataverse
+1995-96,2,1610612745,1610612760,Houston Rockets,Seattle SuperSonics,0,-0.2323384910625908,-1.7633242070925204,0,NBA Stats team boxscores via SportsDataverse
+1995-96,2,1610612759,1610612762,San Antonio Spurs,Utah Jazz,0,-0.80354461247663511,0.84738745302839069,0,NBA Stats team boxscores via SportsDataverse
+1995-96,3,1610612741,1610612753,Chicago Bulls,Orlando Magic,1,0.49328456982137903,1.818658326825596,0,NBA Stats team boxscores via SportsDataverse
+1995-96,3,1610612760,1610612762,Seattle SuperSonics,Utah Jazz,1,-0.82697216194841372,1.3353356676794361,0,NBA Stats team boxscores via SportsDataverse
+1995-96,4,1610612741,1610612760,Chicago Bulls,Seattle SuperSonics,1,1.2188456355670252,0.24020557800878528,0,NBA Stats team boxscores via SportsDataverse

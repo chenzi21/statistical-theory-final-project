@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" role="img" aria-labelledby="title desc">
+<title id="title">Defense loses relative importance in the modern NBA playoffs</title>
+<desc id="desc">Stage-weighted standardized logistic coefficients in traditional and modern eras. Offense changes from 1.196 to 1.142, defense from 1.352 to 0.543. Contrast 0.755, p=0.000857.</desc>
+<rect width="1000" height="640" fill="#FFFFFF" rx="18"/>
+<text x="48" y="53" font-family="Arial, sans-serif" font-size="36" fill="#142337" font-weight="700" text-anchor="start">Defense loses relative importance</text>
+<text x="48" y="87" font-family="Arial, sans-serif" font-size="20" fill="#53657B" font-weight="400" text-anchor="start">NBA playoffs · 30 seasons · stage-adjusted logistic regression</text>
+<line x1="108" y1="480" x2="850" y2="480" stroke="#E2E8F0" stroke-width="1" stroke-linecap="round"/>
+<text x="94" y="486" font-family="Arial, sans-serif" font-size="17" fill="#53657B" font-weight="400" text-anchor="end">0.0</text>
+<line x1="108" y1="352.5" x2="850" y2="352.5" stroke="#E2E8F0" stroke-width="1" stroke-linecap="round"/>
+<text x="94" y="358.5" font-family="Arial, sans-serif" font-size="17" fill="#53657B" font-weight="400" text-anchor="end">0.5</text>
+<line x1="108" y1="225.0" x2="850" y2="225.0" stroke="#E2E8F0" stroke-width="1" stroke-linecap="round"/>
+<text x="94" y="231.0" font-family="Arial, sans-serif" font-size="17" fill="#53657B" font-weight="400" text-anchor="end">1.0</text>
+<line x1="108" y1="97.5" x2="850" y2="97.5" stroke="#E2E8F0" stroke-width="1" stroke-linecap="round"/>
+<text x="94" y="103.5" font-family="Arial, sans-serif" font-size="17" fill="#53657B" font-weight="400" text-anchor="end">1.5</text>
+<text x="108" y="113" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="start">Log-odds coefficient per standardized unit</text>
+<line x1="255" y1="175.05982891655032" x2="700" y2="188.74123855834222" stroke="#D97706" stroke-width="5" stroke-linecap="round"/>
+<circle cx="255" cy="175.05982891655032" r="8" fill="#D97706" stroke="#fff" stroke-width="2"/>
+<circle cx="700" cy="188.74123855834222" r="8" fill="#D97706" stroke="#fff" stroke-width="2"/>
+<text x="239" y="180.05982891655032" font-family="Arial, sans-serif" font-size="23" fill="#D97706" font-weight="700" text-anchor="end">1.196</text>
+<text x="718" y="186.74123855834222" font-family="Arial, sans-serif" font-size="22" fill="#D97706" font-weight="700" text-anchor="start">Offense  1.142</text>
+<text x="718" y="211.74123855834222" font-family="Arial, sans-serif" font-size="17" fill="#D97706" font-weight="400" text-anchor="start">-0.054 change</text>
+<line x1="255" y1="135.13061588814838" x2="700" y2="341.46126649809594" stroke="#2563EB" stroke-width="5" stroke-linecap="round"/>
+<circle cx="255" cy="135.13061588814838" r="8" fill="#2563EB" stroke="#fff" stroke-width="2"/>
+<circle cx="700" cy="341.46126649809594" r="8" fill="#2563EB" stroke="#fff" stroke-width="2"/>
+<text x="239" y="140.13061588814838" font-family="Arial, sans-serif" font-size="23" fill="#2563EB" font-weight="700" text-anchor="end">1.352</text>
+<text x="718" y="339.46126649809594" font-family="Arial, sans-serif" font-size="22" fill="#2563EB" font-weight="700" text-anchor="start">Defense  0.543</text>
+<text x="718" y="364.46126649809594" font-family="Arial, sans-serif" font-size="17" fill="#2563EB" font-weight="400" text-anchor="start">-0.809 change</text>
+<text x="255" y="510" font-family="Arial, sans-serif" font-size="19" fill="#142337" font-weight="700" text-anchor="middle">TRADITIONAL</text>
+<text x="255" y="535" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="middle">1996–97 to 2012–13</text>
+<text x="700" y="510" font-family="Arial, sans-serif" font-size="19" fill="#142337" font-weight="700" text-anchor="middle">MODERN</text>
+<text x="700" y="535" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="middle">2013–14 to 2025–26</text>
+<rect x="48" y="555" width="904" height="55" rx="12" fill="#EEF4FF"/>
+<text x="68" y="590" font-family="Arial, sans-serif" font-size="24" fill="#142337" font-weight="700" text-anchor="start">Relative shift  +0.755</text>
+<text x="928" y="590" font-family="Arial, sans-serif" font-size="22" fill="#142337" font-weight="700" text-anchor="end">One-sided p = 0.000857</text>
+<text x="48" y="630" font-family="Arial, sans-serif" font-size="14" fill="#53657B" font-weight="400" text-anchor="start">Series-count-weighted stage coefficients (80% early / 20% late), not annual estimates.</text>
+</svg>

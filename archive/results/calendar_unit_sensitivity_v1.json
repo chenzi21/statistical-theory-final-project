@@ -1,0 +1,154 @@
+{
+  "continuous": [
+    {
+      "unit_years": 10,
+      "discrete_blocks": false,
+      "theta_o": -0.20517407729767134,
+      "theta_d": -0.5278179095976162,
+      "contrast_per_decade": 0.32264383229994487,
+      "two_question_bonferroni": 0.04331013899774876,
+      "effect": 0.32264383229994487,
+      "se": 0.1596688114797153,
+      "wald_z": 2.020706669698824,
+      "ci95": [
+        0.009698712345387384,
+        0.6355889522545024
+      ],
+      "p": 0.02165506949887438,
+      "p_t_sensitivity": 0.026314728248238106,
+      "n": 450,
+      "seasons": 30,
+      "lag": 3,
+      "alternative": "greater"
+    },
+    {
+      "unit_years": 5,
+      "discrete_blocks": false,
+      "theta_o": -0.10258703864883569,
+      "theta_d": -0.2639089547988081,
+      "contrast_per_decade": 0.32264383229994487,
+      "two_question_bonferroni": 0.04331013899774876,
+      "effect": 0.16132191614997243,
+      "se": 0.07983440573985764,
+      "wald_z": 2.020706669698824,
+      "ci95": [
+        0.004849356172693692,
+        0.3177944761272512
+      ],
+      "p": 0.02165506949887438,
+      "p_t_sensitivity": 0.026314728248238106,
+      "n": 450,
+      "seasons": 30,
+      "lag": 3,
+      "alternative": "greater"
+    },
+    {
+      "unit_years": 3,
+      "discrete_blocks": false,
+      "theta_o": -0.061552223189301404,
+      "theta_d": -0.15834537287928488,
+      "contrast_per_decade": 0.3226438322999449,
+      "two_question_bonferroni": 0.04331013899774868,
+      "effect": 0.09679314968998348,
+      "se": 0.04790064344391459,
+      "wald_z": 2.0207066696988245,
+      "ci95": [
+        0.002909613703616226,
+        0.19067668567635074
+      ],
+      "p": 0.02165506949887434,
+      "p_t_sensitivity": 0.026314728248238106,
+      "n": 450,
+      "seasons": 30,
+      "lag": 3,
+      "alternative": "greater"
+    },
+    {
+      "unit_years": 1,
+      "discrete_blocks": false,
+      "theta_o": -0.02051740772976713,
+      "theta_d": -0.05278179095976162,
+      "contrast_per_decade": 0.32264383229994487,
+      "two_question_bonferroni": 0.04331013899774876,
+      "effect": 0.03226438322999449,
+      "se": 0.01596688114797153,
+      "wald_z": 2.020706669698824,
+      "ci95": [
+        0.0009698712345387397,
+        0.06355889522545025
+      ],
+      "p": 0.02165506949887438,
+      "p_t_sensitivity": 0.026314728248238106,
+      "n": 450,
+      "seasons": 30,
+      "lag": 3,
+      "alternative": "greater"
+    }
+  ],
+  "discrete": [
+    {
+      "unit_years": 10,
+      "discrete_blocks": true,
+      "theta_o": -0.22153849906120843,
+      "theta_d": -0.5170980334175381,
+      "contrast_per_decade": 0.2955595343563297,
+      "two_question_bonferroni": 0.08880118414806622,
+      "effect": 0.2955595343563297,
+      "se": 0.17367918536027124,
+      "wald_z": 1.701755646442238,
+      "ci95": [
+        -0.044845413814058155,
+        0.6359644825267176
+      ],
+      "p": 0.04440059207403311,
+      "p_t_sensitivity": 0.04975011480579772,
+      "n": 450,
+      "seasons": 30,
+      "lag": 3,
+      "alternative": "greater"
+    },
+    {
+      "unit_years": 5,
+      "discrete_blocks": true,
+      "theta_o": -0.11294786687373395,
+      "theta_d": -0.2372050397239075,
+      "contrast_per_decade": 0.24851434570034708,
+      "two_question_bonferroni": 0.15308118355672828,
+      "effect": 0.12425717285017354,
+      "se": 0.08697022582892927,
+      "wald_z": 1.4287323238022611,
+      "ci95": [
+        -0.04620133750184299,
+        0.2947156832021901
+      ],
+      "p": 0.07654059177836414,
+      "p_t_sensitivity": 0.08188221715517541,
+      "n": 450,
+      "seasons": 30,
+      "lag": 3,
+      "alternative": "greater"
+    },
+    {
+      "unit_years": 3,
+      "discrete_blocks": true,
+      "theta_o": -0.05900566524394843,
+      "theta_d": -0.1567109556567761,
+      "contrast_per_decade": 0.3256843013760922,
+      "two_question_bonferroni": 0.039305641547377826,
+      "effect": 0.09770529041282766,
+      "se": 0.04740736685882346,
+      "wald_z": 2.0609727324402694,
+      "ci95": [
+        0.004788558767655923,
+        0.19062202205799939
+      ],
+      "p": 0.019652820773688913,
+      "p_t_sensitivity": 0.024186829970685553,
+      "n": 450,
+      "seasons": 30,
+      "lag": 3,
+      "alternative": "greater"
+    }
+  ],
+  "interpretation": "Exploratory time-coding sensitivity. Adjustments correspond to the two named questions individually for each model, not a multiplicity correction across these variants."
+}
