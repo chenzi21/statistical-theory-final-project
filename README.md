@@ -79,6 +79,18 @@ Counts indicate significant results at the 5% level (nominal except for the expl
 
 The overlapping sensitivity checks are not independent replications. The historical boundary and model were refined during exploratory analysis; nominal inference and the reported multiple-comparison adjustments are not a guarantee of study-wide error control. The finding is associational and scoped to playoff series.
 
+## Supplementary methodological robustness
+
+Three post-analysis checks address measurement reliability, three-point shooting variability, and small-cluster statistical calibration. The frozen primary specification is unchanged.
+
+| Concern | Key supplementary result |
+|---|---|
+| Strength measurement reliability | League-wide defense–offense split-half correlation gap declines by 0.072 (two-sided p = 0.000250; 1,000 random splits per season). The playoff-qualifier-only diagnostic shows nearly equal declines (relative change +0.0034, p = 0.948). |
+| Three-point conversion variability | Removing the conversion component from defensive advantage retains the relative playoff era shift (one-sided p = 0.000445). |
+| Normal reference approximation | Independent and dependent wild score bootstrap checks yield one-sided p = 0.009040 and 0.002820, respectively. |
+
+See [Supplementary methodological robustness](supplementary/METHODOLOGICAL_ROBUSTNESS.md) for the full three investigations, figures, limitations, and reproducible code. These exploratory checks neither establish causality nor constitute independent confirmation of the era-shift hypothesis.
+
 ## Reproduce the primary study
 
 From the repository root, using Python 3.10+ (standard library only):

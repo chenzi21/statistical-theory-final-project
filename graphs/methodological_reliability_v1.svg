@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="820" viewBox="0 0 1000 820" role="img" aria-labelledby="title desc">
+<title id="title">Regular-season strength reliability across NBA eras</title><desc id="desc">Average across 1000 random game splits per season: offense 0.764 to 0.756, defense 0.760 to 0.679. Relative decline -0.072, p=0.00025. Lower panel shows the estimate at 20, 100, 250, 500 and 1000 splits.</desc>
+<rect width="1000" height="820" fill="#FFFFFF" rx="18"/>
+<text x="48" y="52" font-family="Arial, sans-serif" font-size="36" fill="#142337" font-weight="700" text-anchor="start">Defensive advantage became less stable</text>
+<text x="48" y="85" font-family="Arial, sans-serif" font-size="20" fill="#53657B" font-weight="400" text-anchor="start">30 seasons · all NBA teams · 1,000 randomized splits per season</text>
+<rect x="116" y="118" width="16" height="16" fill="#D97706" rx="3" opacity="1"/>
+<text x="139" y="132" font-family="Arial, sans-serif" font-size="17" fill="#53657B" font-weight="400" text-anchor="start">Offense</text>
+<rect x="227" y="118" width="16" height="16" fill="#2563EB" rx="3" opacity="1"/>
+<text x="250" y="132" font-family="Arial, sans-serif" font-size="17" fill="#53657B" font-weight="400" text-anchor="start">Defense</text>
+<line x1="116" y1="418" x2="920" y2="418" stroke="#E2E8F0" stroke-width="1"/>
+<text x="104" y="424" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="end">0.00</text>
+<line x1="116" y1="353.0" x2="920" y2="353.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="104" y="359.0" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="end">0.25</text>
+<line x1="116" y1="288.0" x2="920" y2="288.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="104" y="294.0" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="end">0.50</text>
+<line x1="116" y1="223.0" x2="920" y2="223.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="104" y="229.0" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="end">0.75</text>
+<line x1="116" y1="158" x2="920" y2="158" stroke="#E2E8F0" stroke-width="1"/>
+<text x="104" y="164" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="end">1.00</text>
+<text x="116" y="151" font-family="Arial, sans-serif" font-size="15" fill="#53657B" font-weight="400" text-anchor="start">Mean Pearson correlation</text>
+<rect x="260" y="219.40493351412485" width="58" height="198.59506648587515" fill="#D97706" rx="4" opacity="1"/>
+<text x="289" y="207.40493351412485" font-family="Arial, sans-serif" font-size="20" fill="#D97706" font-weight="700" text-anchor="middle">0.764</text>
+<rect x="332" y="220.5255099500562" width="58" height="197.4744900499438" fill="#2563EB" rx="4" opacity="1"/>
+<text x="361" y="208.5255099500562" font-family="Arial, sans-serif" font-size="20" fill="#2563EB" font-weight="700" text-anchor="middle">0.760</text>
+<text x="325" y="447" font-family="Arial, sans-serif" font-size="18" fill="#142337" font-weight="700" text-anchor="middle">TRADITIONAL</text>
+<text x="325" y="470" font-family="Arial, sans-serif" font-size="15" fill="#53657B" font-weight="400" text-anchor="middle">1996–97 to 2012–13</text>
+<rect x="649" y="221.55832525603563" width="58" height="196.44167474396437" fill="#D97706" rx="4" opacity="1"/>
+<text x="678" y="209.55832525603563" font-family="Arial, sans-serif" font-size="20" fill="#D97706" font-weight="700" text-anchor="middle">0.756</text>
+<rect x="721" y="241.40704547456178" width="58" height="176.59295452543822" fill="#2563EB" rx="4" opacity="1"/>
+<text x="750" y="229.40704547456178" font-family="Arial, sans-serif" font-size="20" fill="#2563EB" font-weight="700" text-anchor="middle">0.679</text>
+<text x="714" y="447" font-family="Arial, sans-serif" font-size="18" fill="#142337" font-weight="700" text-anchor="middle">MODERN</text>
+<text x="714" y="470" font-family="Arial, sans-serif" font-size="15" fill="#53657B" font-weight="400" text-anchor="middle">2013–14 to 2025–26</text>
+<rect x="48" y="486" width="904" height="48" fill="#EEF4FF" rx="10" opacity="1"/>
+<text x="67" y="516" font-family="Arial, sans-serif" font-size="21" fill="#142337" font-weight="700" text-anchor="start">Relative defensive reliability change: -0.072</text>
+<text x="931" y="516" font-family="Arial, sans-serif" font-size="20" fill="#142337" font-weight="700" text-anchor="end">Two-sided p = 0.00025</text>
+<text x="48" y="569" font-family="Arial, sans-serif" font-size="25" fill="#142337" font-weight="700" text-anchor="start">Randomization convergence</text>
+<text x="48" y="593" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="start">Change in (defense correlation − offense correlation), modern minus traditional</text>
+<line x1="116" y1="740.0" x2="920" y2="740.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="104" y="745.0" font-family="Arial, sans-serif" font-size="14" fill="#53657B" font-weight="400" text-anchor="end">-0.080</text>
+<line x1="116" y1="698.6666666666666" x2="920" y2="698.6666666666666" stroke="#E2E8F0" stroke-width="1"/>
+<text x="104" y="703.6666666666666" font-family="Arial, sans-serif" font-size="14" fill="#53657B" font-weight="400" text-anchor="end">-0.075</text>
+<line x1="116" y1="657.3333333333334" x2="920" y2="657.3333333333334" stroke="#E2E8F0" stroke-width="1"/>
+<text x="104" y="662.3333333333334" font-family="Arial, sans-serif" font-size="14" fill="#53657B" font-weight="400" text-anchor="end">-0.070</text>
+<line x1="116" y1="616.0" x2="920" y2="616.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="104" y="621.0" font-family="Arial, sans-serif" font-size="14" fill="#53657B" font-weight="400" text-anchor="end">-0.065</text>
+<line x1="151.0" y1="674.2567156655731" x2="334.5" y2="697.0792689492371" stroke="#2563EB" stroke-width="3"/>
+<line x1="334.5" y1="697.0792689492371" x2="518.0" y2="694.5764181017544" stroke="#2563EB" stroke-width="3"/>
+<line x1="518.0" y1="694.5764181017544" x2="701.5" y2="686.0783594412987" stroke="#2563EB" stroke-width="3"/>
+<line x1="701.5" y1="686.0783594412987" x2="885.0" y2="674.1255971901935" stroke="#2563EB" stroke-width="3"/>
+<circle cx="151.0" cy="674.2567156655731" r="6" fill="#2563EB" stroke="#fff" stroke-width="2"/>
+<text x="151.0" y="764" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="middle">20</text>
+<circle cx="334.5" cy="697.0792689492371" r="6" fill="#2563EB" stroke="#fff" stroke-width="2"/>
+<text x="334.5" y="764" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="middle">100</text>
+<circle cx="518.0" cy="694.5764181017544" r="6" fill="#2563EB" stroke="#fff" stroke-width="2"/>
+<text x="518.0" y="764" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="middle">250</text>
+<circle cx="701.5" cy="686.0783594412987" r="6" fill="#2563EB" stroke="#fff" stroke-width="2"/>
+<text x="701.5" y="764" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="middle">500</text>
+<circle cx="885.0" cy="674.1255971901935" r="6" fill="#2563EB" stroke="#fff" stroke-width="2"/>
+<text x="885.0" y="764" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="middle">1000</text>
+<text x="518" y="790" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="middle">Random splits per season (checkpoints)</text>
+<text x="48" y="812" font-family="Arial, sans-serif" font-size="13" fill="#53657B" font-weight="400" text-anchor="start">30 season-level observations; repeated splits reduce simulation error, not sampling uncertainty.</text>
+</svg>

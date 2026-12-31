@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="900" viewBox="0 0 1000 900" role="img" aria-labelledby="title desc">
+<title id="title">Defensive scoring decomposition and exclusion sensitivity</title><desc id="desc">Stage-weighted standardized coefficients, traditional and modern. Offense 1.174 to 1.139; volume 0.564 to 0.371; conversion 0.726 to 0.270; other defense 1.088 to 0.555. Excluding conversion: offense 0.988 to 1.124 and defense 0.998 to 0.433; p=0.000445.</desc>
+<rect width="1000" height="900" fill="#FFFFFF" rx="18"/>
+<text x="48" y="52" font-family="Arial, sans-serif" font-size="33" fill="#142337" font-weight="700" text-anchor="start">The era shift survives removing 3PT conversion</text>
+<text x="48" y="85" font-family="Arial, sans-serif" font-size="20" fill="#53657B" font-weight="400" text-anchor="start">30 seasons · 450 playoff series · fixed era boundary and stage effects</text>
+<text x="48" y="125" font-family="Arial, sans-serif" font-size="24" fill="#142337" font-weight="700" text-anchor="start">A. Separate defensive components</text>
+<rect x="116" y="141" width="16" height="16" fill="#94A3B8" rx="3" opacity="1"/>
+<text x="139" y="155" font-family="Arial, sans-serif" font-size="17" fill="#53657B" font-weight="400" text-anchor="start">Traditional</text>
+<rect x="263" y="141" width="16" height="16" fill="#2563EB" rx="3" opacity="1"/>
+<text x="286" y="155" font-family="Arial, sans-serif" font-size="17" fill="#53657B" font-weight="400" text-anchor="start">Modern</text>
+<line x1="116" y1="405.0" x2="920" y2="405.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="104" y="410.0" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="end">0.0</text>
+<line x1="116" y1="342.1428571428571" x2="920" y2="342.1428571428571" stroke="#E2E8F0" stroke-width="1"/>
+<text x="104" y="347.1428571428571" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="end">0.4</text>
+<line x1="116" y1="279.2857142857143" x2="920" y2="279.2857142857143" stroke="#E2E8F0" stroke-width="1"/>
+<text x="104" y="284.2857142857143" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="end">0.8</text>
+<line x1="116" y1="216.42857142857142" x2="920" y2="216.42857142857142" stroke="#E2E8F0" stroke-width="1"/>
+<text x="104" y="221.42857142857142" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="end">1.2</text>
+<rect x="159" y="220.46052762090665" width="50" height="184.53947237909335" fill="#94A3B8" rx="3" opacity="1"/>
+<text x="184" y="212.46052762090665" font-family="Arial, sans-serif" font-size="17" fill="#142337" font-weight="700" text-anchor="middle">1.174</text>
+<rect x="221" y="226.06645685932668" width="50" height="178.93354314067332" fill="#2563EB" rx="3" opacity="1"/>
+<text x="246" y="218.06645685932668" font-family="Arial, sans-serif" font-size="17" fill="#142337" font-weight="700" text-anchor="middle">1.139</text>
+<text x="215" y="431" font-family="Arial, sans-serif" font-size="17" fill="#142337" font-weight="700" text-anchor="middle">Offense</text>
+<rect x="360" y="316.42199533430767" width="50" height="88.57800466569233" fill="#94A3B8" rx="3" opacity="1"/>
+<text x="385" y="308.42199533430767" font-family="Arial, sans-serif" font-size="17" fill="#142337" font-weight="700" text-anchor="middle">0.564</text>
+<rect x="422" y="346.65167489402194" width="50" height="58.34832510597806" fill="#2563EB" rx="3" opacity="1"/>
+<text x="447" y="338.65167489402194" font-family="Arial, sans-serif" font-size="17" fill="#142337" font-weight="700" text-anchor="middle">0.371</text>
+<text x="416" y="431" font-family="Arial, sans-serif" font-size="17" fill="#142337" font-weight="700" text-anchor="middle">3PT volume</text>
+<text x="416" y="451" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="middle">defense</text>
+<rect x="561" y="290.8745953580615" width="50" height="114.12540464193847" fill="#94A3B8" rx="3" opacity="1"/>
+<text x="586" y="282.8745953580615" font-family="Arial, sans-serif" font-size="17" fill="#142337" font-weight="700" text-anchor="middle">0.726</text>
+<rect x="623" y="362.5551532067389" width="50" height="42.44484679326109" fill="#2563EB" rx="3" opacity="1"/>
+<text x="648" y="354.5551532067389" font-family="Arial, sans-serif" font-size="17" fill="#142337" font-weight="700" text-anchor="middle">0.270</text>
+<text x="617" y="431" font-family="Arial, sans-serif" font-size="17" fill="#142337" font-weight="700" text-anchor="middle">3PT conversion</text>
+<text x="617" y="451" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="middle">defense</text>
+<rect x="762" y="234.09003360959917" width="50" height="170.90996639040083" fill="#94A3B8" rx="3" opacity="1"/>
+<text x="787" y="226.09003360959917" font-family="Arial, sans-serif" font-size="17" fill="#142337" font-weight="700" text-anchor="middle">1.088</text>
+<rect x="824" y="317.868462162802" width="50" height="87.13153783719798" fill="#2563EB" rx="3" opacity="1"/>
+<text x="849" y="309.868462162802" font-family="Arial, sans-serif" font-size="17" fill="#142337" font-weight="700" text-anchor="middle">0.554</text>
+<text x="818" y="431" font-family="Arial, sans-serif" font-size="17" fill="#142337" font-weight="700" text-anchor="middle">Other</text>
+<text x="818" y="451" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="middle">defense</text>
+<line x1="48" y1="474" x2="952" y2="474" stroke="#E2E8F0" stroke-width="1"/>
+<text x="48" y="510" font-family="Arial, sans-serif" font-size="24" fill="#142337" font-weight="700" text-anchor="start">B. Refit with three-point conversion removed</text>
+<rect x="116" y="527" width="16" height="16" fill="#D97706" rx="3" opacity="1"/>
+<text x="139" y="541" font-family="Arial, sans-serif" font-size="17" fill="#53657B" font-weight="400" text-anchor="start">Offense</text>
+<rect x="227" y="527" width="16" height="16" fill="#2563EB" rx="3" opacity="1"/>
+<text x="250" y="541" font-family="Arial, sans-serif" font-size="17" fill="#53657B" font-weight="400" text-anchor="start">Defense excluding 3PT conversion</text>
+<line x1="116" y1="765.0" x2="920" y2="765.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="104" y="770.0" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="end">0.0</text>
+<line x1="116" y1="703.4615384615385" x2="920" y2="703.4615384615385" stroke="#E2E8F0" stroke-width="1"/>
+<text x="104" y="708.4615384615385" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="end">0.4</text>
+<line x1="116" y1="641.9230769230769" x2="920" y2="641.9230769230769" stroke="#E2E8F0" stroke-width="1"/>
+<text x="104" y="646.9230769230769" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="end">0.8</text>
+<line x1="116" y1="580.3846153846154" x2="920" y2="580.3846153846154" stroke="#E2E8F0" stroke-width="1"/>
+<text x="104" y="585.3846153846154" font-family="Arial, sans-serif" font-size="16" fill="#53657B" font-weight="400" text-anchor="end">1.2</text>
+<rect x="260" y="613.033621116076" width="58" height="151.966378883924" fill="#D97706" rx="3" opacity="1"/>
+<text x="289" y="605.033621116076" font-family="Arial, sans-serif" font-size="20" fill="#D97706" font-weight="700" text-anchor="middle">0.988</text>
+<rect x="332" y="611.4363214399418" width="58" height="153.56367856005818" fill="#2563EB" rx="3" opacity="1"/>
+<text x="361" y="603.4363214399418" font-family="Arial, sans-serif" font-size="20" fill="#2563EB" font-weight="700" text-anchor="middle">0.998</text>
+<text x="325" y="791" font-family="Arial, sans-serif" font-size="18" fill="#142337" font-weight="700" text-anchor="middle">TRADITIONAL</text>
+<rect x="649" y="592.0064398771768" width="58" height="172.99356012282317" fill="#D97706" rx="3" opacity="1"/>
+<text x="678" y="584.0064398771768" font-family="Arial, sans-serif" font-size="20" fill="#D97706" font-weight="700" text-anchor="middle">1.124</text>
+<rect x="721" y="698.3111045161972" width="58" height="66.68889548380275" fill="#2563EB" rx="3" opacity="1"/>
+<text x="750" y="690.3111045161972" font-family="Arial, sans-serif" font-size="20" fill="#2563EB" font-weight="700" text-anchor="middle">0.433</text>
+<text x="714" y="791" font-family="Arial, sans-serif" font-size="18" fill="#142337" font-weight="700" text-anchor="middle">MODERN</text>
+<rect x="48" y="807" width="904" height="52" fill="#EEF4FF" rx="10" opacity="1"/>
+<text x="65" y="839" font-family="Arial, sans-serif" font-size="20" fill="#142337" font-weight="700" text-anchor="start">Original p = 0.000857</text>
+<text x="935" y="839" font-family="Arial, sans-serif" font-size="20" fill="#142337" font-weight="700" text-anchor="end">Excluding conversion p = 0.000445</text>
+<text x="48" y="884" font-family="Arial, sans-serif" font-size="14" fill="#53657B" font-weight="400" text-anchor="start">Stage-weighted standardized log-odds coefficients (80% early / 20% late); not probabilities.</text>
+</svg>
